@@ -1,0 +1,5 @@
+.env
+.ignorar
+__pycache__/
+datos/
+dato/
