@@ -8,11 +8,11 @@
 ## Puesta en marcha
 ```bash
 pip install -r requirements.txt
-cp .env.example .env              # y ajusta DATABASE_URL si no usas el docker-compose
+cp .env.example .env              # ajusta DATABASE_URL si no usas
 python -m scripts.init_db         # crea tablas + carga el mapeo del CSV
 python -m scripts.migrar_parquet  # (opcional) sube tus parquet antiguos de ./datos o ./dato
 python -m scraper.run             # scrapea todo lo registrado
-python app.py                     # dashboard en http://127.0.0.1:8050
+python app.py                     # dashboard
 ```
 
 ## Uso diario
