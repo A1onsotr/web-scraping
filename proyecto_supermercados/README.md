@@ -9,7 +9,6 @@
 ```bash
 pip install -r requirements.txt
 cp .env.example .env              # y ajusta DATABASE_URL si no usas el docker-compose
-docker compose up -d              # PostgreSQL local (opcional)
 python -m scripts.init_db         # crea tablas + carga el mapeo del CSV
 python -m scripts.migrar_parquet  # (opcional) sube tus parquet antiguos de ./datos o ./dato
 python -m scraper.run             # scrapea todo lo registrado
