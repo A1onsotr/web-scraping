@@ -1,10 +1,5 @@
 # Jumbo vs Santa Isabel — scraper + PostgreSQL + dashboard
 
-## Qué cambió
-- Los parquet se reemplazan por **PostgreSQL** (SQLAlchemy 2).
-- Las categorías se **normalizan** con `config/mapeo_categorias.csv` (cada categoría de cada tienda → una categoría canónica).
-- El scraper guarda en la base y el dashboard lee de la base. `app.py` y los gráficos no cambiaron; `carga.py` solo cambia de dónde lee.
-
 ## Puesta en marcha
 ```bash
 pip install -r requirements.txt
